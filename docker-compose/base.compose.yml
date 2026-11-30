@@ -24,6 +24,7 @@ services:
     restart: unless-stopped
     volumes:
       - panintelligence_keys:/var/panintelligence/Dashboard/keys/
+      - ./csv:/var/panintelligence/Dashboard/tomcat/export/csv/ # Required for CSV exports to work in a load balanced environment
   renderer:
     profiles:
       - renderer
